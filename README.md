@@ -1,27 +1,19 @@
 <h1 align="center">Hi 👋, I'm Himanshu Ghodase</h1>
-<h3 align="center">A Aspiring Machine Learning Engineer | AIML Student from India</h3>
+<h3 align="center">Aspiring Machine Learning & AI Security Engineer | AIML Student from India</h3>
 
-- 🔭 I’m currently working on **Music Transformer, Based on research paper: Music Transformer: Generating Music with Long-Term Structure**
+---
 
-- 🌱 I’m currently learning **Machine Learning Engineering, Deep Learning (PyTorch & TensorFlow), Advanced Python for ML**
+- 🔭 I'm currently working on **[MCP Sentinel](https://github.com/hsghodase/mcp-sentinel)** — a security evaluation and defense platform for Model Context Protocol (MCP) servers
+- 📈 Recently built **[NSE Stock Market Prediction](https://github.com/hsghodase/Stock-Prediction)** — an end-to-end ML pipeline with XGBoost (125 engineered features), walk-forward validation, and a Streamlit dashboard
+- 🌱 I'm currently learning **ML System Design, AI Agent Security (MCP), RAG Architectures, and Quantitative Finance**
+- 👯 I'm looking to collaborate on **AI/ML Engineering, LLM/MCP Security, and Applied Quant/Data Science projects**
+- 👨‍💻 All of my projects are available at **[github.com/hsghodase](https://github.com/hsghodase)**
+- 📫 How to reach me: **himanshu.ghodase@gmail.com**
+- ⚡ Fun fact: **I believe discipline beats motivation**
 
-- 👯 I’m looking to collaborate on **AI/ML Research Projects, Deep Learning Applications, Open-source ML tools**
+---
 
-- 🤝 I’m looking for help with **Advanced ML system design, Research paper implementation, Model optimization & scaling**
-
-- 👨‍💻 All of my projects are available at [https://github.com/hsghodase](https://github.com/hsghodase)
-
-- 📫 How to reach me **himanshu.ghodase@gmail.com**
-
-- ⚡ Fun fact **I believe discipline beats motivation**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/himanshu-ghodase" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="himanshu-ghodase" height="30" width="40" /></a>
-<a href="https://kaggle.com/thephoenix0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="thephoenix0" height="30" width="40" /></a>
-<a href="https://instagram.com/himanshu_ghodase" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="himanshu_ghodase" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/the_known" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="the_known" height="30" width="40" /></a>
-</p>
-
-
-
+### 🛠️ Tech Stack
+- **Languages:** Python, TypeScript, SQL
+- **ML & Quant:** XGBoost, LightGBM, Scikit-learn, PyTorch, SHAP, FinBERT, Pandas, NumPy
+- **AI & Backend:** FastAPI, Streamlit, RAG, Model Context Protocol (MCP), Docker, SQLite
